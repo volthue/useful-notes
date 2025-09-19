@@ -1,0 +1,2 @@
+fullscreen: F11
+zoom in/out code text: ctrl and -/+
