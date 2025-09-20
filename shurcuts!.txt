@@ -1,2 +1,4 @@
 fullscreen: F11
 zoom in/out code text: ctrl and -/+
+select all: ctrl + A
+navigate thru syntax error: F8

@@ -3,3 +3,4 @@
 3. you can also drag files
 4. ctrl + shift + P for command pallete or from settings, should be useful or sum
 5. ctrl + P to search for file in file explorer
+breakpoint: add it to the left of the code line number, stops there to do stuff to it or sum
