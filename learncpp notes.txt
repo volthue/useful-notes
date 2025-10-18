@@ -1,0 +1,3 @@
+1. type examples by hand 
+2. try solving ur own problems before asking for help + experiment with ur code (change number values, try breaking it)
+3. be patient and practice often!
